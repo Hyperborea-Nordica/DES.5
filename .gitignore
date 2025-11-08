@@ -1,0 +1,23 @@
+# Compiled executables
+*.exe
+*.obj
+*.o
+
+# Test files
+test_*.txt
+test_*.des
+*.enc
+
+# Build artifacts
+*.pdb
+*.ilk
+
+# VS Code
+.vscode/
+
+# IDE files
+*.suo
+*.user
+*.sln
+*.vcxproj*
+

@@ -1,0 +1,69 @@
+DES Implementation from "Applied Cryptography"
+===============================================
+
+This software contains two components:
+
+1. ORIGINAL DES IMPLEMENTATION (1983)
+   Files: DES.C, KEYSETUP.C, IO.C, CRUNCH.C, SETUP.C, PERMUTE.C, 
+          RANDBLOC.C, ALPHA.C, GETPASS.C, SP.C, ENCRYPT.C, DECRYPT.C
+
+   Author: Donald P. Mitchell (1983)
+   Source: "Applied Cryptography: Protocols, Algorithms, and Source Code in C"
+           by Bruce Schneier
+
+   These files are published in "Applied Cryptography" for educational purposes.
+   The original code is provided as-is for learning and academic use.
+
+2. MODERNIZATION AND CLI INTERFACE (2025)
+   Files: des-cli.c, crypt.h, Makefile, build*.bat, test.bat, *.md
+
+   This modernization work is released into the PUBLIC DOMAIN.
+   
+   To the extent possible under law, the author(s) have dedicated all 
+   copyright and related and neighboring rights to this modernization 
+   to the public domain worldwide.
+   
+   This software is distributed without any warranty.
+
+EDUCATIONAL PURPOSE ONLY
+=========================
+
+⚠️  WARNING: DES (Data Encryption Standard) is OBSOLETE and INSECURE 
+    by modern cryptographic standards.
+
+This implementation is provided EXCLUSIVELY FOR EDUCATIONAL PURPOSES to:
+- Study classic cryptographic algorithms
+- Learn about block ciphers and symmetric encryption
+- Understand the evolution of cryptography
+- Practice reading and understanding cryptographic code
+
+DO NOT USE THIS SOFTWARE TO PROTECT REAL DATA OR IN PRODUCTION SYSTEMS.
+
+For actual data protection, use modern algorithms such as:
+- AES-256-GCM
+- ChaCha20-Poly1305
+- Or other NIST/IETF approved cryptographic standards
+
+DISCLAIMER
+==========
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+REFERENCES
+==========
+
+- DES: FIPS PUB 46-3 (withdrawn, superseded by AES)
+- Book: "Applied Cryptography" (2nd Edition) by Bruce Schneier
+- Author: Donald P. Mitchell
+- Modernization: 2025
+
+For more information about DES and its history:
+- https://en.wikipedia.org/wiki/Data_Encryption_Standard
+- https://csrc.nist.gov/projects/crypto-standards-and-guidelines/archived-crypto-projects/des
+
